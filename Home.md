@@ -1,2 +1,2 @@
-https://github.com/ghosthgytop/openwrt/archive/master.zip
+https://codeload.github.com/ghosthgytop/openwrt/zip/openwrt-18.06
 
