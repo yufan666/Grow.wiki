@@ -1,2 +1,2 @@
-https://codeload.github.com/ghosthgytop/openwrt/zip/openwrt-18.06
+https://codeload.github.com/ghosthgy/lede/zip/master
 
